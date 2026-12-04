@@ -1,0 +1,21 @@
+{
+  "name": "dios-conmigo-mobile",
+  "version": "1.0.0",
+  "description": "Una aplicación de acompañamiento espiritual. Los usuarios comparten cómo se sienten y reciben un versículo bíblico relevante para ese momento.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0"
+  }
+}
