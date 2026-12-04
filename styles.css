@@ -1,0 +1,78 @@
+/* Dios conmigo, ¿quién vs mí? — MVP */
+:root {
+  --bg: #f7f3ea;
+  --card: #fffdf8;
+  --ink: #2b2118;
+  --muted: #7a6a58;
+  --gold: #b08d2e;
+  --gold-soft: #f0e2b8;
+  --line: #e5dcc6;
+  --green: #2e6b4f;
+  --red: #9b2c2c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg); color: var(--ink); line-height: 1.6;
+}
+header {
+  background: #1f1a14; color: #f7f3ea; padding: 28px 20px; text-align: center;
+}
+header h1 { margin: 0; font-size: 1.7rem; letter-spacing: .02em; }
+header p { margin: 6px 0 0; color: #d9c98f; font-style: italic; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 60px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+h2 { margin-top: 0; font-size: 1.25rem; }
+.muted { color: var(--muted); font-size: .95rem; }
+.badge {
+  display: inline-block; background: var(--gold-soft); color: #6b5510;
+  border-radius: 999px; padding: 3px 12px; font-size: .85rem; margin-bottom: 8px;
+}
+.badge.expired { background: #f6d5d5; color: var(--red); }
+.badge.active { background: #d3ead9; color: var(--green); }
+textarea {
+  width: 100%; min-height: 90px; padding: 12px; font-size: 1rem; font-family: inherit;
+  border: 1px solid var(--line); border-radius: 10px; resize: vertical;
+}
+.emotions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.emotion {
+  border: 1px solid var(--gold); background: #fff; color: var(--ink);
+  border-radius: 999px; padding: 7px 14px; cursor: pointer; font-size: .95rem;
+}
+.emotion.selected { background: var(--gold); color: #fff; }
+button.primary, button.secondary {
+  border: none; border-radius: 10px; padding: 12px 20px; font-size: 1rem;
+  cursor: pointer; font-family: inherit;
+}
+button.primary { background: var(--gold); color: #fff; }
+button.secondary { background: #efe7d3; color: var(--ink); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.verse { font-size: 1.15rem; font-style: italic; }
+.verse-ref { text-align: right; color: var(--gold); font-weight: bold; margin-top: 8px; }
+.history-item { border-top: 1px solid var(--line); padding: 10px 0; }
+.history-item small { color: var(--muted); }
+.plan {
+  border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 12px 0;
+}
+.plan h3 { margin: 0 0 4px; }
+.plan .price { font-size: 1.4rem; color: var(--gold); font-weight: bold; }
+.plan ul { margin: 8px 0; padding-left: 20px; }
+.paypal-box {
+  border: 2px dashed var(--gold); border-radius: 12px; padding: 16px;
+  background: #fffbeF; margin-top: 12px;
+}
+.notice {
+  background: #fff3cd; border: 1px solid #e6c87a; border-radius: 10px;
+  padding: 12px; font-size: .92rem; margin: 12px 0;
+}
+nav.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+nav.tabs button {
+  flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--line);
+  background: #fff; cursor: pointer; font-size: .95rem;
+}
+nav.tabs button.active { background: #1f1a14; color: #f7f3ea; }
+.hidden { display: none; }
+footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 20px; }
