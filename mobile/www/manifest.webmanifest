@@ -1,0 +1,24 @@
+{
+  "background_color": "#f7f3ea",
+  "description": "Acompañamiento espiritual: comparte cómo te sientes y recibe un versículo bíblico para este momento.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-512-maskable.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "en",
+  "name": "God With Me, Who Against Me?",
+  "short_name": "God With Me",
+  "start_url": "index.html",
+  "theme_color": "#1f1a14"
+}
