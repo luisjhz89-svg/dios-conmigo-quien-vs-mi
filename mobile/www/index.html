@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1f1a14">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Dios conmigo, ¿quién vs mí?</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Dios conmigo, ¿quién vs mí?</h1>
+  <p>“Si Dios es por nosotros, ¿quién contra nosotros?” — Romanos 8:31</p>
+</header>
+
+<main>
+  <nav class="tabs">
+    <button data-tab="inicio" class="active">Inicio</button>
+    <button data-tab="membresia">Membresía</button>
+  </nav>
+
+  <!-- ============ INICIO ============ -->
+  <section id="tab-inicio">
+    <div class="card">
+      <div id="trial-status"></div>
+      <button id="demo-expire" class="secondary hidden">Simular fin de la prueba gratis (demo)</button>
+    </div>
+
+    <div class="card">
+      <h2>¿Cómo te sientes hoy?</h2>
+      <p class="muted">Escríbelo con tus palabras. Recibirás un versículo bíblico para este momento. Esto no sustituye la ayuda de un pastor, consejero o profesional de la salud.</p>
+      <textarea id="feeling" placeholder="Ejemplo: hoy me siento triste y con miedo por lo que viene…"></textarea>
+      <p class="muted">O elige una emoción:</p>
+      <div id="emotions" class="emotions"></div>
+      <button id="ask-btn" class="primary">Recibir un versículo</button>
+    </div>
+
+    <div id="verse-result" class="card hidden">
+      <p id="verse-emotion" class="muted"></p>
+      <p id="verse-text" class="verse"></p>
+      <p id="verse-ref" class="verse-ref"></p>
+    </div>
+
+    <div class="card">
+      <h2>Tu historial</h2>
+      <p class="muted">Los versículos que has recibido se guardan solo en este dispositivo.</p>
+      <div id="history-list"></div>
+      <button id="demo-reset" class="secondary">Borrar historial y reiniciar prueba (demo)</button>
+    </div>
+  </section>
+
+  <!-- ============ MEMBRESÍA ============ -->
+  <section id="tab-membresia" class="hidden">
+    <div class="card">
+      <h2>Membresía</h2>
+      <p>Prueba gratis de <strong>7 días</strong>. Después, elige un plan para seguir recibiendo acompañamiento con la Palabra.</p>
+
+      <div class="plan">
+        <h3>Usuario</h3>
+        <p class="price">$1 USD/mes</p>
+        <p class="muted">o $10 USD/año (opcional)</p>
+        <ul>
+          <li>Versículos según cómo te sientes, sin límite</li>
+          <li>Historial en tu dispositivo</li>
+          <li>7 días gratis, sin compromiso</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <h3>Iglesia u organización · hasta 100 personas</h3>
+        <p class="price">$9.99 USD/mes</p>
+        <ul>
+          <li>Acceso para los miembros de tu iglesia u organización</li>
+          <li>Hasta 100 personas</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <h3>Iglesia u organización · 101 a 350 personas</h3>
+        <p class="price">$19.99 USD/mes</p>
+        <ul>
+          <li>Acceso para los miembros de tu iglesia u organización</li>
+          <li>De 101 a 350 personas</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <h3>Para quienes usan el código</h3>
+        <p class="price">$99 USD/año</p>
+        <p class="muted">Desarrollador o empresa chica que usa el código en su producto, con la autoría visible.</p>
+        <p class="price">$299 USD/año</p>
+        <p class="muted">Empresa que lo usa en varios productos o sin mostrar la autoría.</p>
+        <p class="price">Marca blanca o reventa: desde $1,990 USD/año</p>
+        <p class="muted">A tratar, según el caso.</p>
+      </div>
+
+      <div id="paypal-box" class="paypal-box"></div>
+
+      <div class="notice">
+        <strong>Demostración:</strong> este MVP no cobra nada. El botón siguiente solo simula que PayPal aprobó la suscripción, para probar el desbloqueo.
+      </div>
+      <button id="demo-subscribe" class="primary">Activar suscripción (demo, no cobra)</button>
+      <p class="muted">Precios aprobados por el dueño del proyecto el 2026-12-04. Ver PRECIOS.md. Los precios pueden cambiar; los vigentes son los de la página de pago de PayPal.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Dios conmigo, ¿quién vs mí? · Contenido general de acompañamiento espiritual, no es asesoría pastoral ni profesional. Los versículos son de la Biblia (Reina-Valera 1960).
+</footer>
+
+<script src="verses.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
